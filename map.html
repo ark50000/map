@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <p>Multiply evrything in the array with 10:</p>
+        <p id="protect_value"></p>
+        <script>
+            var numbers = [6,7,10,30,5];
+
+            function myFunction(num) {
+            return num*10;
+            }
+            var newarray=numbers.map(myFunction);
+            document.getElementById("protect_value").innerHTML = newarray;
+
+        </script>
+    </body>
+</html>
